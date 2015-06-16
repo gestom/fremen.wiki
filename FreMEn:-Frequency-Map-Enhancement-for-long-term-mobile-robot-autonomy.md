@@ -4,7 +4,7 @@ The concept of Frequency Map Enhancement (FreMEn) allows to introduce the notion
 
 ###How is that useful ?
 
-Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models. These models can **predict the future environment states** with a given level of confidence. The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time. In several long-term experiments, FreMEn [1](#References) demonstrated to improve localization [2], path planning [3], robotic search [4], patrolling [5] and exploration [6].
+Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models. These models can **predict the future environment states** with a given level of confidence. The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time. In several long-term experiments, FreMEn [1](###References) demonstrated to improve localization [2], path planning [3], robotic search [4], patrolling [5] and exploration [6].
 
 ###How does it work ?
 
