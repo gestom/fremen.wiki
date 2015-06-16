@@ -6,7 +6,7 @@ The concept of Frequency Map Enhancement (FreMEn) allows to introduce the notion
 
 Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into a memory-efficient spatio-temporal model. Most importantly, it allows to **predict the future environment states** with a given level of confidence. 
 
-YT("https://www.youtube.com/embed/Qw1kS_5zVwE", print = TRUE)
+[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
 
 ### To which model does it apply ?
 
