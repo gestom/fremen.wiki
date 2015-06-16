@@ -6,7 +6,7 @@ The concept of Frequency Map Enhancement (FreMEn) allows to introduce the notion
 
 Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into a memory-efficient spatio-temporal model. Most importantly, it allows to **predict the future environment states** with a given level of confidence. 
 
-[![FreMEn for Visual Localization](https://raw.githubusercontent.com/wiki/gestom/fremen/pics/localization.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "FreMEn for Visual Localization")
+[![FreMEn for Visual Localization](https://raw.githubusercontent.com/wiki/gestom/fremen/pics/localization.png)](https://www.youtube.com/watch?v=aTr9KD4XMGc"FreMEn for Visual Localization")
 
 ### To which model does it apply ?
 
