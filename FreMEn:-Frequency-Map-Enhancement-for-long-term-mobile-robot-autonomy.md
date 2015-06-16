@@ -4,7 +4,7 @@ The concept of Frequency Map Enhancement (FreMEn) allows to introduce the notion
 
 ### How is that useful ?
 
-Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models. These models can **predict the future environment states** with a given level of confidence. The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time. The FreMEn has demonstrated to improve localization [1,2], path planning [3], robotic search [4] and exploration [5,6]. 
+Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models. These models can **predict the future environment states** with a given level of confidence. The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time. In several long-term experiments, FreMEn [1] demonstrated to improve localization [2], path planning [3], robotic search [4], patrolling [5] and exploration [6].
 
 ### How does it work ?
 
@@ -16,5 +16,9 @@ The concept is based on the idea of frequency transforms, which represent functi
 
 ### Does it apply only to image features ?
 
-No, the concept is quite universal - it works with any environment models that represent the environment by a set of discrete components with binary states. Examples of these models are occupancy grids with cells that are occupied or free, edges of a topological map that are traversable or not, doors are opened or closed, rooms are vacant or occupied, landmarks are visible or occluded. The classic models represent the uncertainty of these states by a single probabilistic value. FreMEn represents the uncertainty by combination of periodic functions obtained through frequency analysis. Examples of FreMEn-enabled models are presented in [7].
+No, the concept is quite universal - it works with any environment models that represent the environment by a set of discrete components with binary states. Examples of these models are occupancy grids with cells that are occupied or free, edges of a topological map that are traversable or not, doors are opened or closed, rooms are vacant or occupied, landmarks are visible or occluded. The classic models represent the uncertainty of these states by a single probabilistic value. FreMEn represents the uncertainty by combination of periodic functions obtained through frequency analysis. Examples of FreMEn-enabled models are presented in [8].
 
+================
+1. T.Krajnik, J.P.Fentanes, G.Cielniak, C.Dondrup, T.Duckett: <b>[Spectral Analysis for Long-Term Robotic Mapping.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_ICRA.pdf)</b> ICRA 2014.
+2. T.Krajnik, J.P.Fentanes, O.M.Mozos, T.Duckett, J.Ekekrantz, M.Hanheide: <b>[Long-term topological localisation for service robots in dynamic environments using spectral maps.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_IROS.pdf)</b> IROS 2014.
+3. T.Krajnik, J.M.Santos, B.Seemann, T.Duckett: <b>[FROctomap: An Efficient Spatio-Temporal Environment Representation.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_TAROS.pdf)</b> TAROS 2014.
