@@ -1,12 +1,12 @@
 ### What is FreMEn ?
 
-The concept of Frequency Map Enhancement (FreMEn) allows to introduce the notion of dynamics into most spatial models used in the mobile robotics domain. The concept is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic. To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability.
+The concept of Frequency Map Enhancement (FreMEn) allows to introduce the notion of dynamics into most spatial models used in the mobile robotics domain. The concept is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic. To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability, which is usual in classic environment models.
 
 ### How is that useful ?
 
-Modeling the uncertainties as probabilistic functions of time allows to predict the future environment states with a given level of confidence. +
+Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into a memory-efficient spatio-temporal model. Most importantly, it allows to **predict the future environment states** with a given level of confidence. 
 
-allows to predict the environment states for a given time. 
+<iframe width="640" height="360" src="https://www.youtube.com/embed/Qw1kS_5zVwE?feature=player_detailpage" frameborder="0" allowfullscreen></iframe>
 
 ### To which model does it apply ?
 
