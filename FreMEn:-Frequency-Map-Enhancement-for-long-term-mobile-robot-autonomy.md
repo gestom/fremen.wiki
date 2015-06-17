@@ -1,13 +1,9 @@
-###What is FreMEn ?
-
 The concept of Frequency Map Enhancement (FreMEn) allows to introduce the notion of dynamics into most spatial models used in the mobile robotics domain. The concept is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic. To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability, which is usual in classic environment models.
 
 ###How is that useful ?
-
 Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models. These models can **predict the future environment states** with a given level of confidence. The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time. In several long-term experiments, FreMEn demonstrated to improve mapping [[1,2](#references)], localization [[3](#references)], path planning [[4](#references)], robotic search [[5](#references)], patrolling [[6](#references)] and exploration [[7](#references)].
 
 ###How does it work ?
-
 The concept is based on the idea of frequency transforms, which represent functions of time by the frequencies that make them up. FreMen simply takes a given sequence of long-term observation of a particular environment state, calculates its frequency spectra by the Fourier transform and stores the most prominent spectral components. These components correspond to the observed periodicities of the given environment state. Knowledge of the spectral components allows to calculate the probability of the environment state for a given time. 
 
 The picture below illustrates the use of FreMEn for visual localization in changing environments. The long-term observations of a particular image feature visibility (red,centre), are transferred to the spectral domain (left). Transferring the most prominent spectral components (left, green) to the time domain provides an analytic expression (centre) representing the probability of the feature being visible at a given time (green, centre). This allows to predict the feature visibility at a time when the robot performs self-localization (blue). In this case, the FreMEn model is applied to all features visible at a given location, which allows to predict its appearance for a specific time. Click the picture to see a video containing a detailed explanation.
@@ -15,13 +11,9 @@ The picture below illustrates the use of FreMEn for visual localization in chang
 [![FreMEn for Visual Localization](https://raw.githubusercontent.com/wiki/gestom/fremen/pics/features.png)](https://www.youtube.com/watch?v=aTr9KD4XMGc"FreMEn for Visual Localization")
 
 ###Does it apply only to image features ?
-
 No, the concept is quite universal - it works with any environment models that represent the environment by a set of discrete components with binary states, e.g. occupancy grids with cells that are occupied or free or topological map with edges that are traversable or not. The classic models represent the uncertainty of these states by probability, which is constant unless updated through direct observation. FreMEn represents the uncertainty by combination of periodic functions obtained through frequency analysis. An overview of experiments with various FreMEn models is provided as a [poster](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2015.pdf).
 
 ![Spatio-temporal occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.](https://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png) Picture: FreMEn occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.
-
-###Acknowledgement
-The research on FreMEn is part of the EU-funded project [STRANDS](http://strands-project.eu): <i>Spatio-Temporal Representation and Activities for Cognitive Control in Long-Term Scenarios</i>, reference 600623.
 
 ###References
 1. T.Krajnik, J.P.Fentanes, G.Cielniak, C.Dondrup, T.Duckett: <b>[Spectral Analysis for Long-Term Robotic Mapping.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_ICRA.pdf)</b>In proceedings of the IEEE International Conference on Robotics and Automation (ICRA), 2014.
@@ -31,3 +23,6 @@ The research on FreMEn is part of the EU-funded project [STRANDS](http://strands
 5. T.Krajnik, M.Kulich, L.Mudrova, R.Ambrus, T.Duckett: <b>[Where's waldo at time t? using spatio-temporal models for mobile robot search.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2015_ICRA_search.pdf)</b> In proceedings of the IEEE International Conference on Robotics and Automation (ICRA), 2015.
 6. T.Krajnik, J.M.Santos, T.Duckett: <b>[Life-Long Spatio-Temporal Exploration of Dynamic Environments.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2015_ECMR_exploration.pdf)</b> In proceedings of the European Conference on Mobile Robotics (ECMR), 2015. (To appear).
 7. J.M.Santos, T.Krajnik, J.P.Fentanes, T.Duckett: <b>[4D Lifelong Exploration of Dynamic Environments.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2015_IROS_exploration.pdf)</b> In proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2015 (In review).
+
+###Acknowledgement
+The research on FreMEn is part of the EU-funded project [STRANDS](http://strands-project.eu): <i>Spatio-Temporal Representation and Activities for Cognitive Control in Long-Term Scenarios</i>, reference 600623.
