@@ -8,7 +8,7 @@ To reflect that, FreMEn models the uncertainty of elementary environment states 
 ![Spatio-temporal occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.](https://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png) FreMEn-based occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.
 
 ###How is that useful ?
-Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models.
+Modeling the uncertainties as probabilistic functions of time allows integration of long-term observations of the same environment into memory-efficient spatio-temporal models.
 These models can **predict the future environment states** with a given level of confidence.
 The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time.
 In several long-term experiments, FreMEn demonstrated to improve mapping [[1,2](#references)], localization [[3,4](#references)], path planning [[5](#references)], robotic search [[6](#references)], patrolling [[7](#references)] and exploration [[8](#references)].
