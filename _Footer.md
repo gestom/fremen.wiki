@@ -1,0 +1,1 @@
+The research on FreMEn is part of the EU-funded project STRANDS: Spatio-Temporal Representation and Activities for Cognitive Control in Long-Term Scenarios, reference 600623.
