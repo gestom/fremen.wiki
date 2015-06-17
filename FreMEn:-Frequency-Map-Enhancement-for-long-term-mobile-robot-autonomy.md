@@ -35,5 +35,3 @@ No, the concept is quite universal - it works with any environment models that r
 6. T.Krajnik, J.M.Santos, T.Duckett: <b>[Life-Long Spatio-Temporal Exploration of Dynamic Environments.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2015_ECMR_exploration.pdf)</b> In proceedings of the European Conference on Mobile Robotics (ECMR), 2015. (In review).
 7. J.M.Santos, T.Krajnik, J.P.Fentanes, T.Duckett: <b>[4D Lifelong Exploration of Dynamic Environments.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2015_IROS_exploration.pdf)</b> In proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2015 (In review).
 
-###Acknowledgement
-The research on FreMEn is part of the EU-funded project [STRANDS](http://strands-project.eu): <i>Spatio-Temporal Representation and Activities for Cognitive Control in Long-Term Scenarios</i>, reference 600623.
