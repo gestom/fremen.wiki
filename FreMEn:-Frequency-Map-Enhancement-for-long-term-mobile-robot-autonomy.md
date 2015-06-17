@@ -1,14 +1,21 @@
 ###What is FreMEn ?
 
-The Frequency Map Enhancement (FreMEn) is an enabling technology for long-term mobile robot autonomy in changing environment.
-It allows to introduce the notion of dynamics into most spatial models used in the mobile robotics domain.
-It is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic. To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability, which is usual in environment models used in mobile robotics.
+The Frequency Map Enhancement (FreMEn) is an enabling technology for long-term mobile robot autonomy in changing environments.
+It allows to introduce the notion of dynamics into most spatial models used in the mobile robotics domain, improving the robots'' ability to cope with naturally-occuring environment changes.
+FreMEn is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic.
+To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability, which is usual in environment models used in mobile robotics.
 
 ###How is that useful ?
-Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models. These models can **predict the future environment states** with a given level of confidence. The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time. In several long-term experiments, FreMEn demonstrated to improve mapping [[1,2](#references)], localization [[3](#references)], path planning [[4](#references)], robotic search [[5](#references)], patrolling [[6](#references)] and exploration [[7](#references)].
+Modeling the uncertainties as probabilistic functions of time allows integration of long-term, diverse  observations of the same environment into memory-efficient spatio-temporal models.
+These models can **predict the future environment states** with a given level of confidence.
+The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time.
+In several long-term experiments, FreMEn demonstrated to improve mapping [[1,2](#references)], localization [[3](#references)], path planning [[4](#references)], robotic search [[5](#references)], patrolling [[6](#references)] and exploration [[7](#references)].
 
 ###How does it work ?
-The concept is based on the idea of frequency transforms, which represent functions of time by the frequencies that make them up. FreMen simply takes a given sequence of long-term observation of a particular environment state, calculates its frequency spectra by the Fourier transform and stores the most prominent spectral components. These components correspond to the observed periodicities of the given environment state. Knowledge of the spectral components allows to calculate the probability of the environment state for a given time. 
+The concept is based on the idea of frequency transforms, which represent functions of time by the frequencies that make them up.
+FreMen simply takes a given sequence of long-term observation of a particular environment state, calculates its frequency spectra by the Fourier transform and stores the most prominent spectral components.
+These components correspond to the observed periodicities of the given environment state.
+Knowledge of the spectral components allows to calculate the probability of the environment state for a given time. 
 
 The picture below illustrates the use of FreMEn for visual localization in changing environments. The long-term observations of a particular image feature visibility (red,centre), are transferred to the spectral domain (left). Transferring the most prominent spectral components (left, green) to the time domain provides an analytic expression (centre) representing the probability of the feature being visible at a given time (green, centre). This allows to predict the feature visibility at a time when the robot performs self-localization (blue). In this case, the FreMEn model is applied to all features visible at a given location, which allows to predict its appearance for a specific time. Click the picture to see a video containing a detailed explanation.
 
