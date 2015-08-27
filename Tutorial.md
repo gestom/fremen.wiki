@@ -31,6 +31,8 @@ If you manage to download and build it, you can quickly try it in a few steps:
 	- Ask to predict the Door state with order 1<b>./predict.sh Door times.txt 1</b>.
 	- Copy the predicted probabilities from the terminal window, which echoes the fremenserver responses, and draw the results:  <b>./draw.sh 'PASTE DATA' door.txt</b>.
 	- You should see a graph with the ground truth data, probabilistic model that shows that the door is open every afternoon and prediction calculated by thresholding the probability by 0.5.
+	- Try increasing the order number for predictions in the previous two steps. You should see that the model will take into account not only daily periodicity, but also the weekly one. 
+	- Try the other, 'bedroom.txt' data as well. 
 
 
 ###References
