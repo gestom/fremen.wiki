@@ -1,6 +1,6 @@
 ###How to try FreMEn ?
 
-The FreMEn is implemented as a ROS-based action server <b>[FremenServer](http://github.com/gestom/fremenserver)</b>, which is also part of the [STRANDS project software release](http://strands.acin.tuwien.ac.at/software.html).
+The FreMEn is implemented as a ROS-based action server <b>[FremenServer](https://github.com/gestom/fremen/tree/master/FremenServer)</b>, which is also part of the [STRANDS project software release](http://strands.acin.tuwien.ac.at/software.html).
 If you manage to download and build it, you can quickly try it in a few steps:
 
 0. Don not forget to source your environment.
