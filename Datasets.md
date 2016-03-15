@@ -1,12 +1,12 @@
-# Witham Wharf RGB-D dataset
+## Witham Wharf RGB-D dataset
 
 The Witham Wharf was collected for purposes of testing RGB-D localization in changing environments. The dataset consists of one training set and three testing sets that cover changes of eight locations in an open-plan office for one year. We provide the gathered data in form of rosbags and color images.
 
-## Download
+### Download
 
-## Purpose
+### Purpose
 
-## Structure
+### Structure
 
 **Rosbags**
 
