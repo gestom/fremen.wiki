@@ -1,10 +1,4 @@
-<!DOCTYPE html>
-<html>
-	<head>
-        <title>MHT Building RGB-D and laser dataset</title>
-	</head>
 
-	<body>
 	<h2>MHT Building RGB-D and laser dataset</h2>
 	<h1>THIS DATASET is not finished yet!</h1>
 	
@@ -70,5 +64,3 @@
 	<h3>Dataset use</h3>
 	If you use the dataset for your research, it is mandatory to cite our <a href="MHT/paper.pdf">paper</a> that describes the data collection in detail.
 	We attached a <a href="MHT/paper.bib">bibtex</a> record for your convenience.
-	</body>
-</html>
