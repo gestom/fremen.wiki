@@ -18,7 +18,7 @@ Color images of the dataset are arranged into eight folders according to the loc
 
 ### Conditions of use
 
-If you use the dataset for your research, it is mandatory to cite [1] that describes the data collection in detail. We attached a bibtex record for your convenience.
+If you use the dataset for your research, it is mandatory to cite [[1](#references)] that describes the data collection in detail. We attached a bibtex record for your convenience.
 
 ###References
 1. T.Krajnik, J.P.Fentanes, G.Cielniak, C.Dondrup, T.Duckett: <b>[Spectral Analysis for Long-Term Robotic Mapping.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_ICRA.pdf)</b>In proceedings of the IEEE International Conference on Robotics and Automation (ICRA), 2014. <b>[bibtex](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_ICRA.bib)</b>
