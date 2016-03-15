@@ -3,6 +3,34 @@
 The Witham Wharf was collected for purposes of testing RGB-D localization in changing environments. The dataset consists of one training set and three testing sets that cover changes of eight locations in an open-plan office for one year. We provide the gathered data in form of rosbags and color images.
 
 ### Download
+                <table border="0" align="center">
+                <tr><td>
+                <table border="1" align="center">
+                <tr><td colspan="2" align="center">August 2013</td></tr>
+                <tr><td  align="center">2D data</td><td align="center">3D data</td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-23.zip">2D_2013-08-23</a> </td><td><a href="MHT/3D_2013-08-23.zip">3D_2013-08-23</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-24.zip">2D_2013-08-24</a> </td><td><a href="MHT/3D_2013-08-24.zip">3D_2013-08-24</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-25.zip">2D_2013-08-25</a> </td><td><a href="MHT/3D_2013-08-25.zip">3D_2013-08-25</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-26.zip">2D_2013-08-26</a> </td><td><a href="MHT/3D_2013-08-26.zip">3D_2013-08-26</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-27.zip">2D_2013-08-27</a> </td><td><a href="MHT/3D_2013-08-27.zip">3D_2013-08-27</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-28.zip">2D_2013-08-28</a> </td><td><a href="MHT/3D_2013-08-28.zip">3D_2013-08-28</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-29.zip">2D_2013-08-29</a> </td><td><a href="MHT/3D_2013-08-29.zip">3D_2013-08-29</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-08-30.zip">2D_2013-08-30</a> </td><td><a href="MHT/3D_2013-08-30.zip">3D_2013-08-30</a></td></tr>
+                </table>
+</td><td width="30"></td><td>
+                <table border="1" align="center">
+                <tr><td colspan="2" align="center">September 2013</td></tr>
+                <tr><td  align="center">2D data</td><td align="center">3D data</td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-09-01.zip">2D_2013-09-01</a> </td><td><a href="MHT/3D_2013-09-01.zip">3D_2013-09-01</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-09-01.zip">2D_2013-09-02</a> </td><td><a href="MHT/3D_2013-09-01.zip">3D_2013-09-02</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-09-01.zip">2D_2013-09-03</a> </td><td><a href="MHT/3D_2013-09-01.zip">3D_2013-09-03</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-09-01.zip">2D_2013-09-04</a> </td><td><a href="MHT/3D_2013-09-01.zip">3D_2013-09-04</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-09-01.zip">2D_2013-09-05</a> </td><td><a href="MHT/3D_2013-09-01.zip">3D_2013-09-05</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-09-01.zip">2D_2013-09-06</a> </td><td><a href="MHT/3D_2013-09-01.zip">3D_2013-09-06</a></td></tr>
+                <tr><td align="right"><a href="MHT/2D_2013-09-01.zip">2D_2013-09-07</a> </td><td><a href="MHT/3D_2013-09-01.zip">3D_2013-09-07</a></td></tr>
+                </table>
+</td><tr>
+                                </table>
 
 ### Purpose
 
