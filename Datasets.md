@@ -1,0 +1,1 @@
+To demonstrate the method's ability to improve performance of mobile robots operating in long-term scenarios, we evaluated its performance using a number of different datasets. These datasets are now released as an [LCAS long-term dataset collection](https://lcas.lincoln.ac.uk/owncloud/shared/datasets/).
