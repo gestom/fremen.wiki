@@ -5,9 +5,7 @@ It allows to introduce the notion of dynamics into most spatial models used in t
 FreMEn is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic.
 To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability, which is usual in environment models used in mobile robotics.
 
-![ajaj](http://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png)
-[blbla](aaaa)
-![Spatio-temporal occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.](http://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png) FreMEn-based occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.
+![Spatio-temporal occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.](https://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png) FreMEn-based occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.
 
 ### How is that useful ?
 Modeling the uncertainties as probabilistic functions of time allows integration of long-term observations of the same environment into memory-efficient spatio-temporal models.
@@ -24,7 +22,7 @@ Knowledge of the spectral components allows to calculate the probability of the 
 
 The picture below illustrates the use of FreMEn for visual localization in changing environments. The long-term observations of a particular image feature visibility (red,centre), are transferred to the spectral domain (left). Transferring the most prominent spectral components (left, green) to the time domain provides an analytic expression (centre) representing the probability of the feature being visible at a given time (green, centre). This allows to predict the feature visibility at a time when the robot performs self-localization (blue). In this case, the FreMEn model is applied to all features visible at a given location, which allows to predict its appearance for a specific time.
 
-[![FreMEn for Visual Localization](http://raw.githubusercontent.com/wiki/gestom/fremen/pics/features.png)](http://www.youtube.com/watch?v=aTr9KD4XMGc"FreMEn for Visual Localization")
+[![FreMEn for Visual Localization](https://raw.githubusercontent.com/wiki/gestom/fremen/pics/features.png)](http://www.youtube.com/watch?v=aTr9KD4XMGc"FreMEn for Visual Localization")
 <b>Click the picture to see a detailed explanation - make sure you have sound on.</b>
 
 ### Does it apply only to image features ?
