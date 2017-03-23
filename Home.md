@@ -1,4 +1,4 @@
-###What is FreMEn ?
+### What is FreMEn ?
 
 The Frequency Map Enhancement (FreMEn) is an enabling technology for long-term mobile robot autonomy in changing environments~[[1](#references)].
 It allows to introduce the notion of dynamics into most spatial models used in the mobile robotics domain, improving the robots'' ability to cope with naturally-occuring environment changes.
@@ -7,14 +7,14 @@ To reflect that, FreMEn models the uncertainty of elementary environment states 
 
 ![Spatio-temporal occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.](http://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png) FreMEn-based occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.
 
-###How is that useful ?
+### How is that useful ?
 Modeling the uncertainties as probabilistic functions of time allows integration of long-term observations of the same environment into memory-efficient spatio-temporal models.
 These models can **predict the future environment states** with a given level of confidence.
 The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time.
 In several long-term experiments, FreMEn demonstrated to improve mapping [[1,2,3](#references)], localization [[1,3,4,5,6](#references)], path planning [[7](#references)], robotic search [[8](#references)], activity recognition [[9](#references)], patrolling [[10](#references)], exploration [[11,12](#references)], task scheduling [[13](#references)] and human-robot interaction [[14](#references)]. 
 The FreMEn method outperformed other temporal models (e.g. Gaussian processes) both in terms of prediction accuracy and computational efficiency [[8,9,10,12,15](#references)].
 
-###How does it work ?
+### How does it work ?
 The concept is based on the idea of frequency transforms, which represent functions of time by the frequencies that make them up.
 FreMen simply takes a given sequence of long-term observation of a particular environment state, calculates its frequency spectra by the Fourier transform and stores the most prominent spectral components.
 These components correspond to the observed periodicities of the given environment state.
@@ -25,14 +25,14 @@ The picture below illustrates the use of FreMEn for visual localization in chang
 [![FreMEn for Visual Localization](http://raw.githubusercontent.com/wiki/gestom/fremen/pics/features.png)](http://www.youtube.com/watch?v=aTr9KD4XMGc"FreMEn for Visual Localization")
 <b>Click the picture to see a detailed explanation - make sure you have sound on.</b>
 
-###Does it apply only to image features ?
+### Does it apply only to image features ?
 No, the concept is quite universal - it works with any environment models that represent the environment by a set of discrete components with binary states, e.g. occupancy grids with cells that are occupied or free or topological map with edges that are traversable or not. The classic models represent the uncertainty of these states by probability, which is constant unless updated through direct observation. FreMEn represents the uncertainty by combination of periodic functions obtained through frequency analysis. An overview of experiments with various FreMEn models is provided as a [poster](http://raw.githubusercontent.com/wiki/gestom/fremen/posters/Fremen_2015.pdf).
 
-###Where can I download it ?
+### Where can I download it ?
 
 The FreMEn is part of a software release of the EU-funded project [STRANDS](http://strands-project.eu). You can get its source code on [STRANDS github](http://github.com/strands-project/) or as a [Ubuntu package](http://strands.acin.tuwien.ac.at/software.html). FreMEn is implemented as a ROS action server.
 
-###References
+### References
 1. T.Krajnik, J.P.Fentanes, J.Santos, T.Duckett: <b>[FreMEn: FreMEn: Frequency Map Enhancement for Long-Term Mobile Robot Autonomy in Changing Environments.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2017_TRO.pdf)</b> To appear in IEEE Transactions on Robotics, 2017. [[bibtex](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2017_TRO.bib)]
 2. T.Krajnik, J.P.Fentanes, G.Cielniak, C.Dondrup, T.Duckett: <b>[Spectral Analysis for Long-Term Robotic Mapping.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_ICRA.pdf)</b> In proceedings of the IEEE International Conference on Robotics and Automation (ICRA), 2014. [[bibtex](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_ICRA.bib)]
 3. T.Krajnik, J.M.Santos, B.Seemann, T.Duckett: <b>[FROctomap: An Efficient Spatio-Temporal Environment Representation.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_TAROS.pdf)</b> In proceedings of Towards Autonomous Robotic Systems (TAROS), 2014. [[bibtex](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2014_TAROS.bib)]
