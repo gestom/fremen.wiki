@@ -5,6 +5,8 @@ It allows to introduce the notion of dynamics into most spatial models used in t
 FreMEn is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic.
 To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability, which is usual in environment models used in mobile robotics.
 
+![ajaj](http://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png)
+[blbla](aaaa)
 ![Spatio-temporal occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.](http://raw.githubusercontent.com/wiki/gestom/fremen/pics/grid.png) FreMEn-based occupancy grid of the Lincoln Centre for Autonomous Systems (L-CAS) office. The static cells are in green and cells that exhibit daily periodicity are in red.
 
 ### How is that useful ?
