@@ -1,6 +1,6 @@
 ### What is FreMEn ?
 
-The Frequency Map Enhancement (FreMEn) is an enabling technology for long-term mobile robot autonomy in changing environments~[[1](#references)].
+The Frequency Map Enhancement (FreMEn) is an enabling technology for long-term mobile robot autonomy in changing environments [[1](#references)], but is applicable to problems outside the robotics domain.
 It allows to introduce the notion of dynamics into most spatial models used in the mobile robotics domain, improving the robots'' ability to cope with naturally-occuring environment changes.
 FreMEn is based on an assumption that from a mid- to long-term perspective, some of the environment dynamics are periodic.
 To reflect that, FreMEn models the uncertainty of elementary environment states by combination of periodic functions rather than by a constant probability, which is usual in environment models used in mobile robotics.
