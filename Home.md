@@ -11,7 +11,7 @@ To reflect that, FreMEn models the uncertainty of elementary environment states 
 Modeling the uncertainties as probabilistic functions of time allows integration of long-term observations of the same environment into memory-efficient spatio-temporal models.
 These models can **predict the future environment states** with a given level of confidence.
 The predictive power of the FreMEn models improves the ability of mobile robots to operate in changing environments for long periods of time.
-In several long-term experiments, FreMEn demonstrated to improve mapping [[1,2,3](#references)], localization [[1,3,4,5,6](#references)], path planning [[7](#references)], robotic search [[8](#references)], activity recognition [[9](#references)], patrolling [[10](#references)], exploration [[11,12](#references)], task scheduling [[13](#references)] and human-robot interaction [[14](#references)]. Moreover, it allows for temporal-context-based novelty and anomaly detection [1,2].
+In several long-term experiments, FreMEn demonstrated to improve mapping [[1,2,3](#references)], localization [[1,3,4,5,6](#references)], path planning [[7](#references)], robotic search [[8](#references)], activity recognition [[9](#references)], patrolling [[10](#references)], exploration [[11,12](#references)], task scheduling [[13](#references)] and human-robot interaction [[14](#references)]. Moreover, it allows for temporal-context-based novelty and anomaly detection [[1,2](#references)].
 The FreMEn method outperformed other temporal models (e.g. Gaussian processes) both in terms of prediction accuracy and computational efficiency [[8,9,10,12,15](#references)].
 
 ### How does it work ?
