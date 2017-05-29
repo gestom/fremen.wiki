@@ -1,0 +1,1 @@
+[Example - automatic benchmarking of visual long-term localisation](https://github.com/gestom/long-term_topological_localisation)
