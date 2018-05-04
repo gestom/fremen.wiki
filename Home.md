@@ -30,7 +30,7 @@ No, the concept is quite universal - it works with any environment models that r
 
 ### Where can I download it ?
 
-The FreMEn is part of a software release of the EU-funded project [STRANDS](http://strands-project.eu). You can get its source code on [STRANDS github](http://github.com/strands-project/) or as a [Ubuntu package](http://strands.acin.tuwien.ac.at/software.html). FreMEn is implemented as a ROS action server.
+FreMEn is implemented as a ROS action server and it's available at this github repository. Early version of the FreMEn method is part of a software release of the EU-funded project [STRANDS](http://strands-project.eu). You can get its source code on [STRANDS github](http://github.com/strands-project/) or as a [Ubuntu package](http://strands.acin.tuwien.ac.at/software.html). 
 
 ### References
 1. T.Krajnik, J.P.Fentanes, J.Santos, T.Duckett: <b>[FreMEn: FreMEn: Frequency Map Enhancement for Long-Term Mobile Robot Autonomy in Changing Environments.](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2017_TRO.pdf)</b>IEEE Transactions on Robotics, 2017. [[bibtex](http://raw.githubusercontent.com/wiki/gestom/fremen/papers/fremen_2017_TRO.bib)]
