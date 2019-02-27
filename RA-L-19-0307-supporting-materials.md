@@ -1,1 +1,1 @@
-The code and data to rerun the first experiment in RA-L 18-0278 is available [on github](https://github.com/gestom/Hypertime-RAL-18-0278)
+The code and data to rerun the first experiment in RA-L 19-0307 is available [on github](https://github.com/gestom/Hypertime-RAL-19-0307)
