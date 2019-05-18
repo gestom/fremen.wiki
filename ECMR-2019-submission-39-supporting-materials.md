@@ -1,1 +1,1 @@
-The code and data to rerun the first experiment in RA-L 19-0307 is available [on github](https://github.com/atomousek/WHyTeS)
+The code and data to rerun the first experiment in ECMR 2019 submission 39 is available [on github](https://github.com/atomousek/WHyTeS)
