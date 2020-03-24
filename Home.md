@@ -1,9 +1,7 @@
-### žhavé novinky:
+# žhavé novinky:
 ## [Stáhni appku a staň se FreMEn Explorerem !](https://app.chronorobotics.tk)
-# [Přečti si více na našich stránkách:](https://app.chronorobotics.tk)
+### [Přečti si více na našich stránkách:](https://app.chronorobotics.tk)
 [![FreMEn for Visual Localization](https://chronorobotics.tk/user/pages/01.home/contracovid.png)](https://chronorobotics.tk/cs/)
-
-... or read much, much more
 
 
 
