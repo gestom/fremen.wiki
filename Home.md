@@ -1,6 +1,6 @@
 # NEWS !
 
-[![FreMEn for Visual Localization](https://chronorobotics.tk/user/pages/01.home/contracovid.png))](https://chronorobotics.tk/cs/)
+[![FreMEn for Visual Localization](https://chronorobotics.tk/user/pages/01.home/contracovid.png)](https://chronorobotics.tk/cs/)
 
 
 
