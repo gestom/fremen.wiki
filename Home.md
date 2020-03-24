@@ -1,4 +1,4 @@
-# NEWS !
+# NEWS ! Download the app, collect the data, knock down the virus!
 
 [![FreMEn for Visual Localization](https://chronorobotics.tk/user/pages/01.home/contracovid.png)](https://chronorobotics.tk/cs/)
 
