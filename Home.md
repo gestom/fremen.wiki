@@ -1,9 +1,10 @@
 # NEWS ! 
 ## [DOWNLOAD APP - COLLECT DATA - FINISH VIRUS](https://app.chronorobotics.tk)
 ## [Become FreMEn Explorer](https://app.chronorobotics.tk)
-
+... or read more
 [![FreMEn for Visual Localization](https://chronorobotics.tk/user/pages/01.home/contracovid.png)](https://chronorobotics.tk/cs/)
 
+... or read much, much more
 
 
 
