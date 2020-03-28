@@ -1,9 +1,6 @@
-# Žhavé novinky:
-## [Stáhni appku a staň se FreMEn Explorerem !](https://app.chronorobotics.tk)
-### [Přečti si více na našich stránkách:](https://app.chronorobotics.tk)
-[![FreMEn for Visual Localization](https://chronorobotics.tk/user/pages/01.home/contracovid.png)](https://chronorobotics.tk/cs/)
-
-
+# News:
+## [The method is tested to fight COVID19, help us in data collection](https://app.chronorobotics.tk)
+### [More to read here:](https://app.chronorobotics.tk)
 
 ### What is FreMEn ?
 
