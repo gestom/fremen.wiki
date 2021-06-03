@@ -1,6 +1,6 @@
 # News:
-## [FreMEn used as core of a crowd forecasting system for efficient social distancing](https://kdynakoupit.cz)
-### [More to read here:](https://chronorobotics.fel.cvut.cz/en/ai-vs-covid)
+### [FreMEn used as core of a crowd forecasting system for efficient social distancing](https://kdynakoupit.cz)
+#### [More to read here:](https://chronorobotics.fel.cvut.cz/en/ai-vs-covid)
 
 ### What is FreMEn ?
 
