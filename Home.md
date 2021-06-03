@@ -1,6 +1,6 @@
 # News:
-## [The method is tested to fight COVID19, help us in data collection](https://app.chronorobotics.tk)
-### [More to read here:](https://app.chronorobotics.tk)
+## [The method is a core of a crowd forecasting system for efficient social distancing](https://kdynakoupit.cz)
+### [More to read here:](https://chronorobotics.fel.cvut.cz/en/ai-vs-covid)
 
 ### What is FreMEn ?
 
