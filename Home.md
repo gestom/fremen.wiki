@@ -1,5 +1,5 @@
 # News:
-## [The method is a core of a crowd forecasting system for efficient social distancing](https://kdynakoupit.cz)
+## [FreMEn used as core of a crowd forecasting system for efficient social distancing](https://kdynakoupit.cz)
 ### [More to read here:](https://chronorobotics.fel.cvut.cz/en/ai-vs-covid)
 
 ### What is FreMEn ?
