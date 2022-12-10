@@ -1,7 +1,3 @@
-# News:
-### [FreMEn used as core of a crowd forecasting system for efficient social distancing](https://kdynakoupit.cz)
-#### [More to read here:](https://chronorobotics.fel.cvut.cz/en/ai-vs-covid)
-
 ### What is FreMEn ?
 
 The Frequency Map Enhancement (FreMEn) is an enabling technology for long-term mobile robot autonomy in changing environments [[1](#references)], but is applicable to problems outside the robotics domain.
